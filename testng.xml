@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name = "OrangeHRM Suite">
+<test name = "Base Test">
+<classes>
+	<class name = "base.BaseTest"/>
+</classes>
+</test>
+</suite>

@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runners.TestRunner" time="1234.345" tests="25" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="25"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Sriram\orangehrm-automation\target\test-classes;C:\Sriram\orangehrm-automation\target\classes;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-java\4.40.0\selenium-java-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-api\4.40.0\selenium-api-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.40.0\selenium-chrome-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.40.0\selenium-chromium-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-json\4.40.0\selenium-json-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.40.0\selenium-manager-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.40.0\selenium-devtools-v142-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.40.0\selenium-devtools-v143-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v144\4.40.0\selenium-devtools-v144-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.40.0\selenium-edge-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.40.0\selenium-firefox-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-http\4.40.0\selenium-http-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.40.0\selenium-ie-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.40.0\selenium-remote-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\jyoth\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\jyoth\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\jyoth\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-api\1.58.0\opentelemetry-api-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-context\1.58.0\opentelemetry-context-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-common\1.58.0\opentelemetry-common-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.58.0\opentelemetry-exporter-logging-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.58.0\opentelemetry-sdk-common-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.58.0\opentelemetry-sdk-extension-autoconfigure-spi-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.58.0\opentelemetry-sdk-extension-autoconfigure-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.58.0\opentelemetry-sdk-trace-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.58.0\opentelemetry-sdk-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.58.0\opentelemetry-sdk-metrics-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.58.0\opentelemetry-sdk-logs-1.58.0.jar;C:\Users\jyoth\.m2\repository\net\bytebuddy\byte-buddy\1.18.4\byte-buddy-1.18.4.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-os\4.40.0\selenium-os-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.40.0\selenium-safari-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-support\4.40.0\selenium-support-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\jyoth\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\jyoth\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\jyoth\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\jyoth\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\jyoth\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\jyoth\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\jyoth\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\jyoth\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\jyoth\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\jyoth\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\jyoth\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\jyoth\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\jyoth\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\jyoth\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\jyoth\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\jyoth\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\jyoth\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\jyoth\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\jyoth\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\jyoth\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\jyoth\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\Users\jyoth\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\jyoth\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\jyoth\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-testng\7.33.0\cucumber-testng-7.33.0.jar;C:\Users\jyoth\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-core\7.33.0\cucumber-core-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-gherkin\7.33.0\cucumber-gherkin-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.33.0\cucumber-gherkin-messages-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\jyoth\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\jyoth\.m2\repository\io\cucumber\datatable\7.33.0\datatable-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-plugin\7.33.0\cucumber-plugin-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\docstring\7.33.0\docstring-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\html-formatter\22.2.0\html-formatter-22.2.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-java\7.33.0\cucumber-java-7.33.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="25"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Sriram\jdk-25_windows-x64_bin\jdk-25.0.2\bin"/>
+    <property name="sun.java.command" value="C:\Users\jyoth\AppData\Local\Temp\surefire17344255707200831602\surefirebooter-20260212104432815_3.jar C:\Users\jyoth\AppData\Local\Temp\surefire17344255707200831602 2026-02-12T10-44-32_661-jvmRun1 surefire-20260212104432815_1tmp surefire_0-20260212104432815_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Sriram\orangehrm-automation\target\test-classes;C:\Sriram\orangehrm-automation\target\classes;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-java\4.40.0\selenium-java-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-api\4.40.0\selenium-api-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.40.0\selenium-chrome-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.40.0\selenium-chromium-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-json\4.40.0\selenium-json-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.40.0\selenium-manager-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.40.0\selenium-devtools-v142-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v143\4.40.0\selenium-devtools-v143-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v144\4.40.0\selenium-devtools-v144-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.40.0\selenium-edge-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.40.0\selenium-firefox-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-http\4.40.0\selenium-http-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.40.0\selenium-ie-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.40.0\selenium-remote-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\jyoth\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\jyoth\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\jyoth\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-api\1.58.0\opentelemetry-api-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-context\1.58.0\opentelemetry-context-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-common\1.58.0\opentelemetry-common-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.58.0\opentelemetry-exporter-logging-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.58.0\opentelemetry-sdk-common-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.58.0\opentelemetry-sdk-extension-autoconfigure-spi-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.58.0\opentelemetry-sdk-extension-autoconfigure-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.58.0\opentelemetry-sdk-trace-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.58.0\opentelemetry-sdk-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.58.0\opentelemetry-sdk-metrics-1.58.0.jar;C:\Users\jyoth\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.58.0\opentelemetry-sdk-logs-1.58.0.jar;C:\Users\jyoth\.m2\repository\net\bytebuddy\byte-buddy\1.18.4\byte-buddy-1.18.4.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-os\4.40.0\selenium-os-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.40.0\selenium-safari-driver-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\seleniumhq\selenium\selenium-support\4.40.0\selenium-support-4.40.0.jar;C:\Users\jyoth\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\jyoth\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\jyoth\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\jyoth\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\jyoth\.m2\repository\io\github\bonigarcia\webdrivermanager\6.3.3\webdrivermanager-6.3.3.jar;C:\Users\jyoth\.m2\repository\com\google\code\gson\gson\2.13.2\gson-2.13.2.jar;C:\Users\jyoth\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\jyoth\.m2\repository\com\github\docker-java\docker-java\3.6.0\docker-java-3.6.0.jar;C:\Users\jyoth\.m2\repository\com\github\docker-java\docker-java-core\3.6.0\docker-java-core-3.6.0.jar;C:\Users\jyoth\.m2\repository\com\github\docker-java\docker-java-api\3.6.0\docker-java-api-3.6.0.jar;C:\Users\jyoth\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\jyoth\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\jyoth\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\jyoth\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\jyoth\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.6.0\docker-java-transport-httpclient5-3.6.0.jar;C:\Users\jyoth\.m2\repository\com\github\docker-java\docker-java-transport\3.6.0\docker-java-transport-3.6.0.jar;C:\Users\jyoth\.m2\repository\net\java\dev\jna\jna\5.17.0\jna-5.17.0.jar;C:\Users\jyoth\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\jyoth\.m2\repository\org\apache\commons\commons-lang3\3.19.0\commons-lang3-3.19.0.jar;C:\Users\jyoth\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\jyoth\.m2\repository\commons-codec\commons-codec\1.19.0\commons-codec-1.19.0.jar;C:\Users\jyoth\.m2\repository\commons-io\commons-io\2.20.0\commons-io-2.20.0.jar;C:\Users\jyoth\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.4.3\httpclient5-5.4.3.jar;C:\Users\jyoth\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.3.4\httpcore5-5.3.4.jar;C:\Users\jyoth\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.3.4\httpcore5-h2-5.3.4.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-testng\7.33.0\cucumber-testng-7.33.0.jar;C:\Users\jyoth\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-core\7.33.0\cucumber-core-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-gherkin\7.33.0\cucumber-gherkin-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.33.0\cucumber-gherkin-messages-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\gherkin\36.1.0\gherkin-36.1.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\messages\30.1.0\messages-30.1.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\pretty-formatter\2.4.1\pretty-formatter-2.4.1.jar;C:\Users\jyoth\.m2\repository\io\cucumber\query\14.7.0\query-14.7.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\teamcity-formatter\0.2.0\teamcity-formatter-0.2.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\testng-xml-formatter\0.7.0\testng-xml-formatter-0.7.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\usage-formatter\0.1.0\usage-formatter-0.1.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\tag-expressions\8.1.0\tag-expressions-8.1.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-expressions\18.0.1\cucumber-expressions-18.0.1.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-json-formatter\0.3.2\cucumber-json-formatter-0.3.2.jar;C:\Users\jyoth\.m2\repository\io\cucumber\datatable\7.33.0\datatable-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-plugin\7.33.0\cucumber-plugin-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\docstring\7.33.0\docstring-7.33.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\html-formatter\22.2.0\html-formatter-22.2.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\junit-xml-formatter\0.11.0\junit-xml-formatter-0.11.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\ci-environment\12.0.0\ci-environment-12.0.0.jar;C:\Users\jyoth\.m2\repository\io\cucumber\cucumber-java\7.33.0\cucumber-java-7.33.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\jyoth"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Sriram\jdk-25_windows-x64_bin\jdk-25.0.2"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Sriram\orangehrm-automation"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\jyoth\AppData\Local\Temp\surefire17344255707200831602\surefirebooter-20260212104432815_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="25.0.2+10-LTS-69"/>
+    <property name="user.name" value="jyoth"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\jyoth\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\jyoth\AppData\Local\Temp\"/>
+    <property name="java.version" value="25.0.2"/>
+    <property name="user.dir" value="C:\Sriram\orangehrm-automation"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Sriram\jdk-25_windows-x64_bin\jdk-25.0.2\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Docker\Docker\resources\bin;C:\Sriram\jdk-25_windows-x64_bin\jdk-25.0.2\bin;C:\Sriram\apache-maven-3.9.12-bin\apache-maven-3.9.12\bin;C:\Sriram\Git\cmd;C:\Users\jyoth\AppData\Local\Microsoft\WindowsApps;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="25.0.2+10-LTS-69"/>
+    <property name="stdin.encoding" value="Cp1252"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="69.0"/>
+  </properties>
+  <testcase name="runScenario[&quot;Verify Admin page access after login&quot;, &quot;Admin Module&quot;](1)" classname="runners.TestRunner" time="75.213">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Verify Admin page access after login # src/test/resources/features/Admin.feature:4
+Browser launched in HEADLESS mode
+Executing Scenario: Verify Admin page access after login
+Tags: [@RequiresLogin]
+Performing auto-login for: Verify Admin page access after login
+Auto-login successful!
+  ✔ Given User logs into OrangeHRM             # stepdefinitions.LoginSteps.user_logs_into_orange_hrm()
+  ✔ When User navigates to Admin module        # stepdefinitions.LoginSteps.user_navigates_to_admin_module()
+  ✔ Then Admin page should be displayed        # stepdefinitions.LoginSteps.admin_page_should_be_displayed()
+Scenario PASSED: Verify Admin page access after login
+Browser closed successfully
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="runScenario[&quot;Search user by username&quot;, &quot;Admin Module&quot;](2)" classname="runners.TestRunner" time="50.586">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Search user by username       # src/test/resources/features/Admin.feature:9
+Browser launched in HEADLESS mode
+Executing Scenario: Search user by username
+Tags: [@RequiresLogin]
+Performing auto-login for: Search user by username
+Auto-login successful!
+  ✔ Given User logs into OrangeHRM      # stepdefinitions.LoginSteps.user_logs_into_orange_hrm()
+  ✔ When User navigates to Admin module # stepdefinitions.LoginSteps.user_navigates_to_admin_module()
+  ✔ And User initiates search user flow # stepdefinitions.LoginSteps.searchUserFlow()
+  ✔ Then Admin page should be displayed # stepdefinitions.LoginSteps.admin_page_should_be_displayed()
+Scenario PASSED: Search user by username
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Add a new user with valid details&quot;, &quot;Admin Module&quot;](3)" classname="runners.TestRunner" time="42.442">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Add a new user with valid details # src/test/resources/features/Admin.feature:15
+Browser launched in HEADLESS mode
+Executing Scenario: Add a new user with valid details
+Tags: [@RequiresLogin]
+Performing auto-login for: Add a new user with valid details
+Auto-login successful!
+  ✔ Given User logs into OrangeHRM          # stepdefinitions.LoginSteps.user_logs_into_orange_hrm()
+  ✔ When User navigates to Admin module     # stepdefinitions.LoginSteps.user_navigates_to_admin_module()
+  ✔ And User initiates add user flow        # stepdefinitions.LoginSteps.addUserFlow()
+  ✔ Then Admin page should be displayed     # stepdefinitions.LoginSteps.admin_page_should_be_displayed()
+Scenario PASSED: Add a new user with valid details
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Edit existing user details&quot;, &quot;Admin Module&quot;](4)" classname="runners.TestRunner" time="40.134">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Edit existing user details    # src/test/resources/features/Admin.feature:21
+Browser launched in HEADLESS mode
+Executing Scenario: Edit existing user details
+Tags: [@RequiresLogin]
+Performing auto-login for: Edit existing user details
+Auto-login successful!
+  ✔ Given User logs into OrangeHRM      # stepdefinitions.LoginSteps.user_logs_into_orange_hrm()
+  ✔ When User navigates to Admin module # stepdefinitions.LoginSteps.user_navigates_to_admin_module()
+  ✔ And User initiates edit user flow   # stepdefinitions.LoginSteps.editUserFlow()
+  ✔ Then Admin page should be displayed # stepdefinitions.LoginSteps.admin_page_should_be_displayed()
+Scenario PASSED: Edit existing user details
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Delete an existing user&quot;, &quot;Admin Module&quot;](5)" classname="runners.TestRunner" time="40.045">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Delete an existing user       # src/test/resources/features/Admin.feature:27
+Browser launched in HEADLESS mode
+Executing Scenario: Delete an existing user
+Tags: [@RequiresLogin]
+Performing auto-login for: Delete an existing user
+Auto-login successful!
+  ✔ Given User logs into OrangeHRM      # stepdefinitions.LoginSteps.user_logs_into_orange_hrm()
+  ✔ When User navigates to Admin module # stepdefinitions.LoginSteps.user_navigates_to_admin_module()
+  ✔ And User initiates delete user flow # stepdefinitions.LoginSteps.deleteUserFlow()
+  ✔ Then Admin page should be displayed # stepdefinitions.LoginSteps.admin_page_should_be_displayed()
+Scenario PASSED: Delete an existing user
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify forgot password link navigation&quot;, &quot;Forgot Password Module&quot;](6)" classname="runners.TestRunner" time="27.506">
+    <system-out><![CDATA[
+@ForgotPassword
+Scenario: Verify forgot password link navigation # src/test/resources/features/ForgotPassword.feature:4
+Browser launched in HEADLESS mode
+Executing Scenario: Verify forgot password link navigation
+Tags: [@ForgotPassword]
+Skipping auto-login for: Verify forgot password link navigation
+  ✔ Given User launches OrangeHRM application    # stepdefinitions.LoginSteps.launchApplication()
+Forgot Password link clicked successfully
+  ✔ When User clicks on forgot password link     # stepdefinitions.LoginSteps.clickForgotPassword()
+Reset page displayed: true
+  ✔ Then Reset password page should be displayed # stepdefinitions.LoginSteps.verifyResetPage()
+Scenario PASSED: Verify forgot password link navigation
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Reset password with valid username&quot;, &quot;Forgot Password Module&quot;](7)" classname="runners.TestRunner" time="94.132">
+    <system-out><![CDATA[
+@ForgotPassword
+Scenario: Reset password with valid username                   # src/test/resources/features/ForgotPassword.feature:9
+Browser launched in HEADLESS mode
+Executing Scenario: Reset password with valid username
+Tags: [@ForgotPassword]
+Skipping auto-login for: Reset password with valid username
+  ✔ Given User launches OrangeHRM application                  # stepdefinitions.LoginSteps.launchApplication()
+Forgot Password link clicked successfully
+  ✔ When User clicks on forgot password link                   # stepdefinitions.LoginSteps.clickForgotPassword()
+Username entered: Admin
+Reset button clicked
+  ✔ And User enters username "Admin" and submits reset request # stepdefinitions.LoginSteps.user_enters_username_and_submits_reset_request(java.lang.String)
+Success message displayed: true
+  ✔ Then Reset password success message should be displayed    # stepdefinitions.LoginSteps.verifyResetSuccessMessage()
+Scenario PASSED: Reset password with valid username
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Reset password with invalid username&quot;, &quot;Forgot Password Module&quot;](8)" classname="runners.TestRunner" time="47.237">
+    <system-out><![CDATA[
+@ForgotPassword
+Scenario: Reset password with invalid username              # src/test/resources/features/ForgotPassword.feature:15
+Browser launched in HEADLESS mode
+Executing Scenario: Reset password with invalid username
+Tags: [@ForgotPassword]
+Skipping auto-login for: Reset password with invalid username
+  ✔ Given User launches OrangeHRM application               # stepdefinitions.LoginSteps.launchApplication()
+Forgot Password link clicked successfully
+Username entered: InvalidUser
+Reset button clicked
+Password reset completed for: InvalidUser
+  ✔ When User resets password with username "InvalidUser"   # stepdefinitions.LoginSteps.resetPassword(java.lang.String)
+Success message displayed: true
+  ✔ Then Reset password success message should be displayed # stepdefinitions.LoginSteps.verifyResetSuccessMessage()
+Scenario PASSED: Reset password with invalid username
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify success message after reset&quot;, &quot;Forgot Password Module&quot;](9)" classname="runners.TestRunner" time="82.817">
+    <system-out><![CDATA[
+@ForgotPassword
+Scenario: Verify success message after reset                # src/test/resources/features/ForgotPassword.feature:20
+Browser launched in HEADLESS mode
+Executing Scenario: Verify success message after reset
+Tags: [@ForgotPassword]
+Skipping auto-login for: Verify success message after reset
+  ✔ Given User launches OrangeHRM application               # stepdefinitions.LoginSteps.launchApplication()
+Forgot Password link clicked successfully
+Username entered: Admin
+Reset button clicked
+Password reset completed for: Admin
+  ✔ When User resets password with username "Admin"         # stepdefinitions.LoginSteps.resetPassword(java.lang.String)
+Success message displayed: true
+  ✔ Then Reset password success message should be displayed # stepdefinitions.LoginSteps.verifyResetSuccessMessage()
+Scenario PASSED: Verify success message after reset
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Login with valid username and password&quot;, &quot;Login Module&quot;](10)" classname="runners.TestRunner" time="18.141">
+    <system-out><![CDATA[
+@Login
+Scenario: Login with valid username and password # src/test/resources/features/Login.feature:4
+Browser launched in HEADLESS mode
+Executing Scenario: Login with valid username and password
+Tags: [@Login]
+Skipping auto-login for: Login with valid username and password
+  ✔ Given User launches OrangeHRM application    # stepdefinitions.LoginSteps.launchApplication()
+  ✔ When User enters valid username and password # stepdefinitions.LoginSteps.validLogin()
+  ✔ Then User should be logged in successfully   # stepdefinitions.LoginSteps.verifySuccessfulLogin()
+Scenario PASSED: Login with valid username and password
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Login with invalid username&quot;, &quot;Login Module&quot;](11)" classname="runners.TestRunner" time="37.228">
+    <system-out><![CDATA[
+@Login
+Scenario: Login with invalid username                    # src/test/resources/features/Login.feature:9
+Browser launched in HEADLESS mode
+Executing Scenario: Login with invalid username
+Tags: [@Login]
+Skipping auto-login for: Login with invalid username
+  ✔ Given User launches OrangeHRM application            # stepdefinitions.LoginSteps.launchApplication()
+  ✔ When User enters invalid username and valid password # stepdefinitions.LoginSteps.invalidUsername()
+  ✔ Then Error message should be displayed               # stepdefinitions.LoginSteps.verifyErrorMessage()
+Scenario PASSED: Login with invalid username
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Login with invalid password&quot;, &quot;Login Module&quot;](12)" classname="runners.TestRunner" time="21.544">
+    <system-out><![CDATA[
+@Login
+Scenario: Login with invalid password                    # src/test/resources/features/Login.feature:14
+Browser launched in HEADLESS mode
+Executing Scenario: Login with invalid password
+Tags: [@Login]
+Skipping auto-login for: Login with invalid password
+  ✔ Given User launches OrangeHRM application            # stepdefinitions.LoginSteps.launchApplication()
+  ✔ When User enters valid username and invalid password # stepdefinitions.LoginSteps.invalidPassword()
+  ✔ Then Error message should be displayed               # stepdefinitions.LoginSteps.verifyErrorMessage()
+Scenario PASSED: Login with invalid password
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Login with blank credentials&quot;, &quot;Login Module&quot;](13)" classname="runners.TestRunner" time="11.203">
+    <system-out><![CDATA[
+@Login
+Scenario: Login with blank credentials                 # src/test/resources/features/Login.feature:19
+Browser launched in HEADLESS mode
+Executing Scenario: Login with blank credentials
+Tags: [@Login]
+Skipping auto-login for: Login with blank credentials
+  ✔ Given User launches OrangeHRM application          # stepdefinitions.LoginSteps.launchApplication()
+  ✔ When User enters blank username and blank password # stepdefinitions.LoginSteps.blankCredentials()
+  ✔ Then User should remain on login page              # stepdefinitions.LoginSteps.verifyUserRemainsOnLoginPage()
+Scenario PASSED: Login with blank credentials
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify all UI elements on Login page&quot;, &quot;Login Module&quot;](14)" classname="runners.TestRunner" time="21.3">
+    <system-out><![CDATA[
+@Login
+Scenario: Verify all UI elements on Login page    # src/test/resources/features/Login.feature:24
+Browser launched in HEADLESS mode
+Executing Scenario: Verify all UI elements on Login page
+Tags: [@Login]
+Skipping auto-login for: Verify all UI elements on Login page
+  ✔ Given User launches OrangeHRM application     # stepdefinitions.LoginSteps.launchApplication()
+  ✔ Then Login page UI elements should be visible # stepdefinitions.LoginSteps.verifyUIElements()
+Scenario PASSED: Verify all UI elements on Login page
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify error message for invalid login&quot;, &quot;Login Module&quot;](15)" classname="runners.TestRunner" time="37.897">
+    <system-out><![CDATA[
+@Login
+Scenario: Verify error message for invalid login           # src/test/resources/features/Login.feature:28
+Browser launched in HEADLESS mode
+Executing Scenario: Verify error message for invalid login
+Tags: [@Login]
+Skipping auto-login for: Verify error message for invalid login
+  ✔ Given User launches OrangeHRM application              # stepdefinitions.LoginSteps.launchApplication()
+  ✔ When User enters invalid username and invalid password # stepdefinitions.LoginSteps.invalidBoth()
+  ✔ Then Error message should be displayed                 # stepdefinitions.LoginSteps.verifyErrorMessage()
+Scenario PASSED: Verify error message for invalid login
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify logout functionality&quot;, &quot;Logout Module&quot;](16)" classname="runners.TestRunner" time="58.14">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Verify logout functionality           # src/test/resources/features/Logout.feature:5
+Browser launched in HEADLESS mode
+Executing Scenario: Verify logout functionality
+Tags: [@RequiresLogin]
+Performing auto-login for: Verify logout functionality
+Auto-login successful!
+  ✔ When User clicks on user profile menu       # stepdefinitions.LogoutSteps.user_clicks_on_user_profile_menu()
+  ✔ And User clicks on Logout                   # stepdefinitions.LogoutSteps.user_clicks_on_logout()
+  ✔ Then User should be logged out successfully # stepdefinitions.LogoutSteps.user_should_be_logged_out_successfully()
+Scenario PASSED: Verify logout functionality
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify session termination after logout&quot;, &quot;Logout Module&quot;](17)" classname="runners.TestRunner" time="38.177">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Verify session termination after logout # src/test/resources/features/Logout.feature:10
+Browser launched in HEADLESS mode
+Executing Scenario: Verify session termination after logout
+Tags: [@RequiresLogin]
+Performing auto-login for: Verify session termination after logout
+Auto-login successful!
+  ✔ When User clicks on user profile menu         # stepdefinitions.LogoutSteps.user_clicks_on_user_profile_menu()
+  ✔ And User clicks on Logout                     # stepdefinitions.LogoutSteps.user_clicks_on_logout()
+  ✔ Then Login page should be displayed           # stepdefinitions.LogoutSteps.login_page_should_be_displayed()
+Scenario PASSED: Verify session termination after logout
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Verify My Info page access&quot;, &quot;My Info Module&quot;](18)" classname="runners.TestRunner" time="49.196">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Verify My Info page access      # src/test/resources/features/MyInfo.feature:5
+Browser launched in HEADLESS mode
+Executing Scenario: Verify My Info page access
+Tags: [@RequiresLogin]
+Performing auto-login for: Verify My Info page access
+Auto-login successful!
+My Info page opened
+  ✔ When User clicks on My Info menu      # stepdefinitions.MyInfoSteps.user_clicks_on_my_info_menu()
+  ✔ Then My Info page should be displayed # stepdefinitions.MyInfoSteps.my_info_page_should_be_displayed()
+Scenario PASSED: Verify My Info page access
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Update personal details&quot;, &quot;My Info Module&quot;](19)" classname="runners.TestRunner" time="72.081">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Update personal details                        # src/test/resources/features/MyInfo.feature:9
+Browser launched in HEADLESS mode
+Executing Scenario: Update personal details
+Tags: [@RequiresLogin]
+Performing auto-login for: Update personal details
+Auto-login successful!
+My Info page opened
+  ✔ When User clicks on My Info menu                     # stepdefinitions.MyInfoSteps.user_clicks_on_my_info_menu()
+Contact details updated successfully
+  ✔ And User updates personal details                    # stepdefinitions.MyInfoSteps.user_updates_personal_details()
+  ✔ Then Personal details should be updated successfully # stepdefinitions.MyInfoSteps.personal_details_should_be_updated_successfully()
+Scenario PASSED: Update personal details
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Update contact details&quot;, &quot;My Info Module&quot;](20)" classname="runners.TestRunner" time="56.732">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Update contact details                        # src/test/resources/features/MyInfo.feature:14
+Browser launched in HEADLESS mode
+Executing Scenario: Update contact details
+Tags: [@RequiresLogin]
+Performing auto-login for: Update contact details
+Auto-login successful!
+My Info page opened
+  ✔ When User clicks on My Info menu                    # stepdefinitions.MyInfoSteps.user_clicks_on_my_info_menu()
+Contact details updated successfully
+  ✔ And User updates contact details                    # stepdefinitions.MyInfoSteps.user_updates_contact_details()
+  ✔ Then Contact details should be updated successfully # stepdefinitions.MyInfoSteps.contact_details_should_be_updated_successfully()
+Scenario PASSED: Update contact details
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Save and verify updated information&quot;, &quot;My Info Module&quot;](21)" classname="runners.TestRunner" time="96.669">
+    <system-out><![CDATA[
+@RequiresLogin
+Scenario: Save and verify updated information             # src/test/resources/features/MyInfo.feature:19
+Browser launched in HEADLESS mode
+Executing Scenario: Save and verify updated information
+Tags: [@RequiresLogin]
+Performing auto-login for: Save and verify updated information
+Auto-login successful!
+My Info page opened
+  ✔ When User clicks on My Info menu                      # stepdefinitions.MyInfoSteps.user_clicks_on_my_info_menu()
+Contact details updated successfully
+  ✔ And User updates personal details                     # stepdefinitions.MyInfoSteps.user_updates_personal_details()
+Contact details updated successfully
+  ✔ And User updates contact details                      # stepdefinitions.MyInfoSteps.user_updates_contact_details()
+  ✔ Then Updated information should be saved successfully # stepdefinitions.MyInfoSteps.updated_information_should_be_saved_successfully()
+Scenario PASSED: Save and verify updated information
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Add a new employee with profile picture&quot;, &quot;PIM Module&quot;](22)" classname="runners.TestRunner" time="70.634">
+    <system-out><![CDATA[
+@RequiresLogin @RequiresLogin
+Scenario: Add a new employee with profile picture                       # src/test/resources/features/PIM.feature:5
+Browser launched in HEADLESS mode
+Executing Scenario: Add a new employee with profile picture
+Tags: [@RequiresLogin, @RequiresLogin]
+Performing auto-login for: Add a new employee with profile picture
+Auto-login successful!
+PIM page opened successfully
+  ✔ When User navigates to PIM page                                     # stepdefinitions.PIMSteps.user_navigates_to_pim_page()
+Add Employee button clicked
+  ✔ And User clicks on Add Employee                                     # stepdefinitions.PIMSteps.user_clicks_on_add_employee()
+Employee ID captured: 0443
+Employee details entered: Rajesh Kumar Sharma
+Captured and stored employee ID: 0443
+  ✔ And User enters employee first name "Rajesh" and last name "Sharma" # stepdefinitions.PIMSteps.user_enters_employee_first_name_and_last_name(java.lang.String,java.lang.String)
+Profile picture uploaded: C:\Sriram\orangehrm-automation\src\test\resources\Employee_Img.png
+  ✔ And User uploads employee profile picture                           # stepdefinitions.PIMSteps.user_uploads_employee_profile_picture()
+Current URL after save: https://opensource-demo.orangehrmlive.com/web/index.php/pim/addEmployee
+Still on add employee page - save may have validation errors
+Employee saved successfully
+  ✔ And User saves the employee details                                 # stepdefinitions.PIMSteps.user_saves_the_employee_details()
+Employee added with ID: 0443
+  ✔ Then Employee should be added successfully                          # stepdefinitions.PIMSteps.employee_should_be_added_successfully()
+Scenario PASSED: Add a new employee with profile picture
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Search for an employee&quot;, &quot;PIM Module&quot;](23)" classname="runners.TestRunner" time="45.422">
+    <system-out><![CDATA[
+@RequiresLogin @RequiresLogin
+Scenario: Search for an employee              # src/test/resources/features/PIM.feature:14
+Browser launched in HEADLESS mode
+Executing Scenario: Search for an employee
+Tags: [@RequiresLogin, @RequiresLogin]
+Performing auto-login for: Search for an employee
+Auto-login successful!
+PIM page opened successfully
+  ✔ When User navigates to PIM page           # stepdefinitions.PIMSteps.user_navigates_to_pim_page()
+Searching for employee ID: 0443
+Employee search initiated for ID: 0443
+  ✔ And User searches employee by employee ID # stepdefinitions.PIMSteps.user_searches_employee_by_employee_id()
+  ✔ Then Employee record should be displayed  # stepdefinitions.PIMSteps.employee_record_should_be_displayed()
+Scenario PASSED: Search for an employee
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Edit employee details&quot;, &quot;PIM Module&quot;](24)" classname="runners.TestRunner" time="71.673">
+    <system-out><![CDATA[
+@RequiresLogin @RequiresLogin
+Scenario: Edit employee details                          # src/test/resources/features/PIM.feature:20
+Browser launched in HEADLESS mode
+Executing Scenario: Edit employee details
+Tags: [@RequiresLogin, @RequiresLogin]
+Performing auto-login for: Edit employee details
+Auto-login successful!
+PIM page opened successfully
+  ✔ When User navigates to PIM page                      # stepdefinitions.PIMSteps.user_navigates_to_pim_page()
+Searching for employee ID: 0443
+Employee search initiated for ID: 0443
+  ✔ And User searches employee by employee ID            # stepdefinitions.PIMSteps.user_searches_employee_by_employee_id()
+Employee edited
+  ✔ And User edits employee personal details             # stepdefinitions.PIMSteps.u_ser_edits_employee_personal_details()
+  ✔ Then Employee details should be updated successfully # stepdefinitions.PIMSteps.employee_details_should_be_updated_successfully()
+Scenario PASSED: Edit employee details
+Browser closed successfully
+]]></system-out>
+  </testcase>
+  <testcase name="runScenario[&quot;Delete an employee&quot;, &quot;PIM Module&quot;](25)" classname="runners.TestRunner" time="27.143">
+    <system-out><![CDATA[
+@RequiresLogin @RequiresLogin
+Scenario: Delete an employee                            # src/test/resources/features/PIM.feature:27
+Browser launched in HEADLESS mode
+Executing Scenario: Delete an employee
+Tags: [@RequiresLogin, @RequiresLogin]
+Performing auto-login for: Delete an employee
+Auto-login successful!
+PIM page opened successfully
+  ✔ When User navigates to PIM page                     # stepdefinitions.PIMSteps.user_navigates_to_pim_page()
+Searching for employee ID: 0443
+Employee search initiated for ID: 0443
+  ✔ And User searches employee by employee ID           # stepdefinitions.PIMSteps.user_searches_employee_by_employee_id()
+Attempting to click delete button...
+Delete button click attempt: 1
+Delete button clicked successfully on attempt 1
+Confirm delete clicked
+Employee deleted successfully
+  ✔ And User deletes the employee record                # stepdefinitions.PIMSteps.user_deletes_the_employee_record()
+  ✔ Then Employee record should be deleted successfully # stepdefinitions.PIMSteps.employee_record_should_be_deleted_successfully()
+Scenario PASSED: Delete an employee
+Browser closed successfully
+]]></system-out>
+  </testcase>
+</testsuite>
